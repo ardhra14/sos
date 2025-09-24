@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SOS Game</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <h1>SOS Game</h1>
+    <div class="game-info">
+        <div class="player">
+            <span>Player 1:</span>
+            <label><input type="radio" name="player1" value="S" checked> S</label>
+            <label><input type="radio" name="player1" value="O"> O</label>
+        </div>
+        <div class="player">
+            <span>Player 2:</span>
+            <label><input type="radio" name="player2" value="S"> S</label>
+            <label><input type="radio" name="player2" value="O" checked> O</label>
+        </div>
+        <div id="turn">Player 1's Turn</div>
+        <div id="score">Score: P1: 0 - P2: 0</div>
+    </div>
+    <div id="game-board"></div>
+    <button id="new-game">New Game</button>
+    <script src="script.js"></script>
+</body>
+</html>
